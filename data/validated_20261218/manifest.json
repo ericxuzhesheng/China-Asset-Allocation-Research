@@ -20,14 +20,14 @@
   ],
   "actual_source_through": {
     "trade_cal.csv": "20261218",
-    "index_dailybasic.csv": "20261217",
+    "index_dailybasic.csv": "20261218",
     "fund_daily_510300.SH.csv": "20261218",
     "fund_adj_510300.SH.csv": "20261218",
     "fund_daily_511010.SH.csv": "20261218",
     "fund_adj_511010.SH.csv": "20261218",
     "fund_daily_518880.SH.csv": "20261218",
     "fund_adj_518880.SH.csv": "20261218",
-    "chinabond_2026.csv": "2026-12-17",
+    "chinabond_2026.csv": "2026-12-18",
     "adjusted_etf": {
       "510300.SH": "2026-12-18",
       "511010.SH": "2026-12-18",
